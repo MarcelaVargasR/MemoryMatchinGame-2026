@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Memory Game</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Slackey&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="app-body">
+    <header class="app-header">
+      <div class="app-container app-header-content">
+        <h1 class="app-title">🎮 Memory Game 🎮</h1>
+        <p class="app-subtitle">
+          How fast can you match them all? Test your memory!
+        </p>
+      </div>
+    </header>
+
+    <main class="app-main">
+      <div class="app-container game-wrapper">
+        <div class="game-toolbar">
+          <div class="game-stat">
+            <span class="game-stat-label">Moves:</span>
+            <span id="moves">0</span>
+          </div>
+
+          <div class="game-stat">
+            <span class="game-stat-label">Pairs Found:</span>
+            <span><span id="pairs">0</span>/8</span>
+          </div>
+
+          <button id="restart" class="game-button">
+            <i class="fas fa-redo"></i>
+            <span>Restart</span>
+          </button>
+        </div>
+
+        <div class="game-board" id="game-board">
+          <!-- Cards will be generated here -->
+        </div>
+
+        <div id="win-message" class="win-modal hidden">
+          <div class="win-modal-card">
+            <h2 class="win-title">🎉Congratulations!🎉</h2>
+            <p class="win-text">
+              You won in <span id="final-moves">0</span> moves!
+            </p>
+            <p class="win-subtext">Your memory skills are impressive!</p>
+
+            <button id="play-again" class="play-again-button">
+              <span>Play Again</span>
+              <i class="fas fa-play"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="app-footer">
+      <p>🌻 Made by Marcela Vargas 🌻</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
